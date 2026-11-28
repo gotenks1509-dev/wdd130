@@ -193,3 +193,124 @@ footer p {
     object-fit: cover;
     margin-left: 8px;
 }
+
+.company-info {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.company-info h1 {
+    margin-bottom: 8px;
+}
+
+.company-info p {
+    margin: 2px 0;
+    font-weight: bold;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 360px;
+    border: 0;
+
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.radio-row,
+.message-row {
+    align-items: start;
+}
+
+.message-row {
+    grid-template-columns: 1fr;
+}
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: var(--body-font);
+}
+
+.checkbox-row {
+    margin-top: 4px;
+    font-size: 0.9rem;
+}
+
+.submit-btn {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-family: var(--heading-font);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent1-color);
+}
+
+.employees {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-top: 24px;
+    text-align: center;
+}
+
+.employees h2 {
+    margin-bottom: 16px;
+}
+
+.employee-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.employee-gallery figure {
+    margin: 0;
+}
+
+.employee-gallery img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.employee-gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
